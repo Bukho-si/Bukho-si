@@ -1,29 +1,31 @@
-#  Hi, I'm Bukho-si
+# Hi, I'm Bukho
 
-# About Me
--  Full-Stack Developer
--  Based in South Africa
--  Currently learning Python & Web Development
--  Building an Escrow SaaS Platform
--  Interested in AI, Automation & Fintech
+Full-stack developer building practical SaaS products for South African communities and small businesses.
 
-# Tech Stack
-- Python
-- HTML & CSS
-- JavaScript (learning)
-- Supabase
-- Lovable
-- Git & GitHub
+## What I'm Building
 
-##  Current Focus
-- Building secure backend-first applications
-- SaaS product development
-- High-ticket automation services
+- **[Dabu](https://github.com/Bukho-si/dabu)** - Community-finance and stokvel platform for savings, statements, and group money management
+- **[Hustlers Fund](https://github.com/Bukho-si/hustlersfund)** - Stokvel management for South African Uber drivers, including contributions, loans, settlements, and reconciliation
+- **[School Ride](https://github.com/Bukho-si/schoolride)** - School transportation platform with web and mobile experiences
+- **[Mzansi Leads](https://github.com/Bukho-si/mzansileads)** - Lead-generation platform built with Next.js and Supabase
+- **[Dabu Wash Hub](https://github.com/Bukho-si/dabuwash)** - Mobile-first car-wash operations and sales management
+- **[Uber/Bolt Earnings Tracker](https://github.com/Bukho-si/uberboltearningstracker)** - Earnings tracking for ride-hailing drivers
 
-##  Contact Me
--  Email: mzansibk@gmail.com
+## Tech Stack
 
-<!---
-Bukho-si/Bukho-si is a special repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Frontend:** React, Next.js, TypeScript, JavaScript, React Native, Expo, Tailwind CSS
+
+**Backend and Data:** Supabase, PostgreSQL, REST APIs
+
+**Platform:** Vite, Git, GitHub
+
+## Focus Areas
+
+- Community finance and stokvel management
+- Mobility and transportation products
+- Small-business operations and lead generation
+- Secure, mobile-first SaaS applications
+
+## Contact
+
+- Email: mzansibk@gmail.com
